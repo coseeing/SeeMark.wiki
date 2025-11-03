@@ -1,7 +1,7 @@
 | id | syntax | props | description | implemented(y/n) |
 |---|---|---|---|---|
 | youtube | `@{YOUTUBE}[title](source)` | title, source | youtube iframe |  |
-| codepen | `@{CODEPEN}[title](url)` | title, source | codepen iframe |  |
+| codepen | `@{CODEPEN}[title](source)` | title, source | codepen iframe |  |
 | github | `@{GITHUB}[title](source)` | title, source | github iframe |  |
 | external_link | `[display](target)` | display, target | 標準連結 | y |
 | external_link_tab | `@[display](target)` | display, target | 連結+開新分頁 |  |
