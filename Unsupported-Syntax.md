@@ -4,9 +4,9 @@
 | codepen | `@{CODEPEN}[title](source)` | title, source | codepen iframe |  |
 | github | `@{GITHUB}[title](source)` | title, source | github iframe |  |
 | external_link | `[display](target)` | display, target | 標準連結 | y |
-| external_link_tab | `@[display](target)` | display, target | 連結+開新分頁 |  |
-| external_link_title | `[display][[title]](target)` | display, title, target | 連結+title |  |
-| external_link_tab_title | `@[display][[title]](target)` | display, title, target | 連結+開新分頁+title |  |
+| external_link_tab | `@[display](target)` | display, target | 連結+開新分頁 | y |
+| external_link_title | `[display][[title]](target)` | display, title, target | 連結+title | y |
+| external_link_tab_title | `@[display][[title]](target)` | display, title, target | 連結+開新分頁+title | y |
 | image | `![alt](source)` | alt, source | 標準圖片 | y |
 | image_link | `![alt](source)((target))` | alt, source, target | 圖片+連結 |  |
 | image_display | `![alt][[display]](source)` | alt, display, source | 圖片+圖說文字 |  |
