@@ -18,18 +18,8 @@
   - The syntax automatically detects YouTube and CodePen URLs and renders them with Youtube/CodePen custom components. For other URLs, a standard iframe is rendered. You can supply your own custom components for YouTube, CodePen, and iframe rendering by passing them to seemark's `createMarkdownToReactParser` function as shown in the usage example below.
 
 ```js
-const seeMarkReactParse = useCallback(
-  (markdown) => {
-    return createMarkdownToReactParser({
-      options: {
-        latexDelimiter,
-        documentFormat,
-        imageFiles,
-        shouldBuildImageObjectURL,
-      },
-      components: { youtube: YouTubeComponent, codepen: CodePenComponent, iframe: IframeComponent },
-    })(markdown);
-  },
-  [imageFiles, latexDelimiter, documentFormat]
-);
+createMarkdownToReactParser({
+  options: {...},
+  components: { youtube: YouTubeComponent, codepen: CodePenComponent, iframe: IframeComponent },
+});
 ```
