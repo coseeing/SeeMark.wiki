@@ -1,8 +1,6 @@
 | id | syntax | props | description | implemented(y/n) |
 |---|---|---|---|---|
-| youtube | `@{YOUTUBE}[title](source)` | title, source | youtube iframe |  |
-| codepen | `@{CODEPEN}[title](source)` | title, source | codepen iframe |  |
-| github | `@{GITHUB}[title](source)` | title, source | github iframe |  |
+| iframe | `@![title](source)` | title, source | YouTube/CodePen iframe | y |
 | external_link | `[display](target)` | display, target | 標準連結 | y |
 | external_link_tab | `@[display](target)` | display, target | 連結+開新分頁 | y |
 | external_link_title | `[display][[title]](target)` | display, title, target | 連結+title | y |
@@ -14,3 +12,7 @@
 | internal_link | `[display]<target>` | display, target | 頁內連結 | y |
 | internal_link_title | `[display][[title]]<target>` | display, title, target | 頁內連結+title | y |
 
+**Notes:**
+- **iframe**: 
+  - The syntax automatically detects YouTube and CodePen URLs and renders them with Youtube/CodePen custom components.
+  - We don't support GitHub since it doesn't have official embed support.
