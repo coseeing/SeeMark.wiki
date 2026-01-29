@@ -1,6 +1,6 @@
 | id | syntax | props | description | implemented(y/n) |
 |---|---|---|---|---|
-| iframe | `@![title](source)` | title, source | YouTube/CodePen iframe | y |
+| iframe | `@![title](source)` | title, source | YouTube/CodePen/一般 iframe | y |
 | external_link | `[display](target)` | display, target | 標準連結 | y |
 | external_link_tab | `@[display](target)` | display, target | 連結+開新分頁 | y |
 | external_link_title | `[display][[title]](target)` | display, title, target | 連結+title | y |
