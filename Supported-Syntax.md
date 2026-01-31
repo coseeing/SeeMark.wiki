@@ -10,8 +10,8 @@
 | image_link | `![alt](source)((target))` | alt, source, target | Image + link | y |
 | image_display | `![alt][[display]](source)` | alt, display, source | Image + caption | y |
 | image_display_link | `![alt][[display]](source)((target))` | alt, display, source, target | Image + caption + link | y |
-| internal_link | `[display]<target>` | display, target | Internal link | y |
-| internal_link_title | `[display][[title]]<target>` | display, title, target | Internal link + title | y |
+| internal_link | `[display]<target>` | display, target | Internal link (in-page anchor link) | y |
+| internal_link_title | `[display][[title]]<target>` | display, title, target | Internal link (in-page anchor link) + title | y |
 | math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed (latex, asciimath), mathMl, svg | Inline math expressions | n |
 
 **Notes:**
