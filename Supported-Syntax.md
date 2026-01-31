@@ -1,6 +1,6 @@
 | id | syntax | props | description | custom |
 |---|---|---|---|---|
-| alert | `> [!TYPE]` or `> [!TYPE]#id` | variant, title, internalLinkId, children | GitHub-style alerts (NOTE, TIP, IMPORTANT, WARNING, CAUTION) | n |
+| alert | `> [!TYPE]` or `> [!TYPE]#id` | variant, title, internalLinkId, children | GitHub-style alerts (variants: NOTE, TIP, IMPORTANT, WARNING, CAUTION) | n |
 | heading | `#`, `##`, `###`, etc. | level, id, text, children | Standard markdown headings with auto-generated IDs | n |
 | iframe | `@![title](source)` | title, source | YouTube/CodePen/general iframe | y |
 | external_link_tab | `@[display](target)` | display, target | Link (opens in new tab) | y |
