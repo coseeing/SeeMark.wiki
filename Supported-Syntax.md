@@ -3,7 +3,6 @@
 | alert | `> [!TYPE]` or `> [!TYPE]#id` | variant, title, internalLinkId, children | GitHub-style alerts (NOTE, TIP, IMPORTANT, WARNING, CAUTION) | n |
 | heading | `#`, `##`, `###`, etc. | level, id, text, children | Standard markdown headings with auto-generated IDs | n |
 | iframe | `@![title](source)` | title, source | YouTube/CodePen/一般 iframe | y |
-| external_link | `[display](target)` | display, target | 標準連結 | n |
 | external_link_tab | `@[display](target)` | display, target | 連結+開新分頁 | y |
 | external_link_title | `[display][[title]](target)` | display, title, target | 連結+title | y |
 | external_link_tab_title | `@[display][[title]](target)` | display, title, target | 連結+開新分頁+title | y |
