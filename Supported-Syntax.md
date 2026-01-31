@@ -1,3 +1,11 @@
+Welcome to SeeMark's supported syntax guide! This table shows all the markdown syntax that SeeMark enhances with custom React components. The **custom** column tells you whether a syntax is unique to SeeMark (`y`) or standard markdown/GitHub syntax (`n`) that works anywhere.
+
+Every element in the table comes with **position tracking** feature. Each rendered component includes a `position` prop with `start` and `end` properties that pinpoint exactly where that element lives in your original markdown source.
+
+SeeMark supports all standard markdown syntax, even if it's not listed below. Unlisted syntax will still render in the final output; it just won't get the enhanced treatment of custom component wrappers or position tracking.
+
+---
+
 | id | syntax | props (besides position-tracking props) | description | custom |
 |---|---|---|---|---|
 | alert | `> [!TYPE]` or `> [!TYPE]#id` | variant (NOTE, TIP, IMPORTANT, WARNING, CAUTION), title, internalLinkId, children | GitHub-style alerts | n |
@@ -14,16 +22,9 @@
 | internal_link_title | `[display][[title]]<target>` | display, title, target | Internal link (in-page anchor link) + title | y |
 | math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed (latex, asciimath), mathMl, svg | Inline math expressions | n |
 
-**Notes:**
-- **custom** column in above table: Indicates whether the syntax is a SeeMark-specific extension.
-    - `n` = Standard markdown/GitHub syntax that works in other markdown parsers
-    - `y` = Custom SeeMark syntax with extended functionality (won't work in standard markdown parsers)
+---
 
-- **position tracking**:
-  - All supported syntax listed in the table (including standard GitHub markdown syntax) will include position information in the rendered components.
-  - The `position` prop (with `start` and `end` properties) indicates the character position of the syntax element in the original markdown source.
-
-- Standard markdown syntax not listed in above table is still supported and will be included in the final output, though without the enhanced SeeMark features like custom component wrappers or position tracking.
+**Additional details:**
 
 - **alert**:
   - Supports GitHub-style blockquote alerts with five variants: NOTE, TIP, IMPORTANT, WARNING, CAUTION.
