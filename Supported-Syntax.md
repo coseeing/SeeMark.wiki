@@ -28,7 +28,7 @@
 - **alert**:
   - Supports GitHub-style blockquote alerts with five variants: NOTE, TIP, IMPORTANT, WARNING, CAUTION.
   - Syntax: `> [!TYPE]` where TYPE is one of the variants (case-insensitive).
-  - Optional internal linking: `> [!TYPE]#id` creates a backlink to `#id-source`.
+  - Optional internal linking: `> [!TYPE]#id` creates an in-page anchor link to `#id-source`.
   - Example: `> [!NOTE]` or `> [!WARNING]#my-warning`
 
 - **heading**:
