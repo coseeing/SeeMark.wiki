@@ -31,8 +31,7 @@
 
 - **heading**:
   - All standard markdown headings (`#` through `######`) are converted to custom components.
-  - IDs are auto-generated from the heading text using slugification.
-  - Duplicate heading texts get numbered suffixes (e.g., `my-heading`, `my-heading-1`).
+  - IDs are auto-generated from the heading text.
 
 - **iframe**:
   - We don't support GitHub since it doesn't have official embed support.
