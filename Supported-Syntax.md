@@ -1,4 +1,4 @@
-| id | syntax | props | description | custom |
+| id | syntax | props (besides `position`) | description | custom |
 |---|---|---|---|---|
 | alert | `> [!TYPE]` or `> [!TYPE]#id` | variant, title, internalLinkId, children | GitHub-style alerts (variants: NOTE, TIP, IMPORTANT, WARNING, CAUTION) | n |
 | external_link_tab | `@[display](target)` | display, target | Link (opens in new tab) | y |
