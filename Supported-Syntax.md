@@ -1,6 +1,6 @@
 | id | syntax | props (besides `position`) | description | custom |
 |---|---|---|---|---|
-| alert | `> [!TYPE]` or `> [!TYPE]#id` | variant, title, internalLinkId, children | GitHub-style alerts (variants: NOTE, TIP, IMPORTANT, WARNING, CAUTION) | n |
+| alert | `> [!TYPE]` or `> [!TYPE]#id` | variant (NOTE, TIP, IMPORTANT, WARNING, CAUTION), title, internalLinkId, children | GitHub-style alerts | n |
 | external_link_tab | `@[display](target)` | display, target | Link (opens in new tab) | y |
 | external_link_title | `[display][[title]](target)` | display, title, target | Link + title | y |
 | external_link_tab_title | `@[display][[title]](target)` | display, title, target | Link (opens in new tab) + title | y |
@@ -12,7 +12,7 @@
 | image_display_link | `![alt][[display]](source)((target))` | alt, display, source, target | Image + caption + link | y |
 | internal_link | `[display]<target>` | display, target | Internal link | y |
 | internal_link_title | `[display][[title]]<target>` | display, title, target | Internal link + title | y |
-| math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed, mathMl, svg | Inline math expressions | n |
+| math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed ('latex' or 'asciimath'), mathMl, svg | Inline math expressions | n |
 
 **Notes:**
 - **custom** column in above table: Indicates whether the syntax is a SeeMark-specific extension.
