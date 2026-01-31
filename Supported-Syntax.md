@@ -1,4 +1,4 @@
-| id | syntax | props | description | customed |
+| id | syntax | props | description | custom |
 |---|---|---|---|---|
 | alert | `> [!TYPE]` or `> [!TYPE]#id` | variant, title, internalLinkId, children | GitHub-style alerts (NOTE, TIP, IMPORTANT, WARNING, CAUTION) | n |
 | heading | `#`, `##`, `###`, etc. | level, id, text, children | Standard markdown headings with auto-generated IDs | n |
@@ -16,16 +16,13 @@
 | math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed, mathMl, svg | Inline math expressions | n |
 
 **Notes:**
-- **customed**: Indicates whether the syntax is a SeeMark-specific extension
+- **custom**: Indicates whether the syntax is a SeeMark-specific extension
     - `n` = Standard markdown/GitHub syntax that works in other markdown parsers
     - `y` = Custom SeeMark syntax with extended functionality (won't work in standard markdown parsers)
-
-Even standard markdown syntax (marked `n`) is enhanced by SeeMark with position tracking and React component rendering.
 
 - **position tracking**:
   - All supported syntax listed in the table (including standard GitHub markdown syntax) will include position information in the rendered components.
   - The `position` prop (with `start` and `end` properties) indicates the character position of the syntax element in the original markdown source.
-  - This applies to both custom SeeMark syntax and standard markdown elements like headings, images, and links.
 
 - **alert**:
   - Supports GitHub-style blockquote alerts with five variants: NOTE, TIP, IMPORTANT, WARNING, CAUTION.
