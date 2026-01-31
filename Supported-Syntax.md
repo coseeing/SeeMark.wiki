@@ -2,7 +2,7 @@ Welcome to SeeMark's supported syntax guide. This table shows all the markdown s
 
 Every element in the table comes with **position tracking** feature. Each rendered component includes a `position` prop with `start` and `end` properties that pinpoint exactly where that element lives in your original markdown source.
 
-SeeMark's markdown parser supports all standard markdown syntax, even if it's not listed below. Unlisted syntax will still render in the final HTML output; it just won't get the enhanced treatment of custom component wrappers or position tracking in the middle of parsing.
+SeeMark's markdown parser supports all standard markdown syntax, even if it's not listed below. Unlisted syntax will still render in the final HTML output; it just won't get the enhanced treatment of custom component wrappers or position tracking in the process of parsing.
 
 ---
 
