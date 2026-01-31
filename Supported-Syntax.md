@@ -15,13 +15,15 @@
 | math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed, mathMl, svg | Inline math expressions | n |
 
 **Notes:**
-- **custom**: Indicates whether the syntax is a SeeMark-specific extension
+- **custom** column in above table: Indicates whether the syntax is a SeeMark-specific extension.
     - `n` = Standard markdown/GitHub syntax that works in other markdown parsers
     - `y` = Custom SeeMark syntax with extended functionality (won't work in standard markdown parsers)
 
 - **position tracking**:
   - All supported syntax listed in the table (including standard GitHub markdown syntax) will include position information in the rendered components.
   - The `position` prop (with `start` and `end` properties) indicates the character position of the syntax element in the original markdown source.
+
+- Standard markdown syntax not listed in above table is still supported and will be included in the final output, though without the enhanced SeeMark features like custom component wrappers or position tracking.
 
 - **alert**:
   - Supports GitHub-style blockquote alerts with five variants: NOTE, TIP, IMPORTANT, WARNING, CAUTION.
