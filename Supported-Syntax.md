@@ -37,7 +37,7 @@ Since SeeMark is build on [marked](https://github.com/markedjs/marked), SeeMark'
   - IDs are auto-generated from the heading text.
   - Difference between `text` and `children` props:
       - `text`: Plain text string (the markdown content). Seemark internally uses it for auto-generating IDs (e.g., `"Hello world and code"`).
-      - `children`: React elements with formatting preserved (e.g., contains `<strong>`, `<code>`, etc).
+      - `children`: React elements with formatting preserved (e.g., contains `<strong>`, `<code>`, etc). Usually you will use `children` to render the content of your custom headings component.
       - Example: For `## Hello **world**`, `text` is the plain string `## Hello **world**`, while `children` is the React elements includes the bold formatting.
 
 - **iframe**:
