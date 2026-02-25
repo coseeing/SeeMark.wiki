@@ -1,6 +1,6 @@
 Welcome to SeeMark's supported syntax documentation. This table below shows all the markdown syntax that SeeMark enhances with custom React components.
 
-To render syntax into custom components, use `createMarkdownToReactParser`, as shown in [usage documentation](https://github.com/coseeing/SeeMark#usage). Pass your own React components via the components option (keyed by **id** in below table) to override defaults custom components provided by SeeMark.
+To render syntax into components, use `createMarkdownToReactParser`, as shown in [usage documentation](https://github.com/coseeing/SeeMark#usage). Pass your own React components via the components option (keyed by **id** in below table) to override SeeMark's default components.
 
 Syntax in the table comes with **position tracking** feature. Each rendered component includes a `position` prop with `start` and `end` properties that pinpoint exactly where it lives in your original markdown source.
 
