@@ -9,17 +9,17 @@ Since SeeMark is build on [marked](https://github.com/markedjs/marked), SeeMark'
 | id | syntax | props (besides position-tracking props) | description | custom |
 |---|---|---|---|---|
 | alert | `> [!TYPE]` or `> [!TYPE]#id` | variant (NOTE, TIP, IMPORTANT, WARNING, CAUTION), title, internalLinkId, children | GitHub-style alerts | n |
-| external_link_tab | `@[display](target)` | display, target | Link (opens in new tab) | y |
-| external_link_title | `[display][[title]](target)` | display, title, target | Link + title | y |
-| external_link_tab_title | `@[display][[title]](target)` | display, title, target | Link (opens in new tab) + title | y |
+| externalLinkTab | `@[display](target)` | display, target | Link (opens in new tab) | y |
+| externalLinkTitle | `[display][[title]](target)` | display, title, target | Link + title | y |
+| externalLinkTabTitle | `@[display][[title]](target)` | display, title, target | Link (opens in new tab) + title | y |
 | heading | `#`, `##`, `###`, etc. | level, id, text, children | Standard markdown headings with auto-generated IDs | n |
 | iframe | `@![title](source)` | title, source | YouTube/CodePen/general iframe | y |
 | image | `![alt](source)` | alt, source | Standard image | n |
-| image_link | `![alt](source)((target))` | alt, source, target | Image + link | y |
-| image_display | `![alt][[display]](source)` | alt, display, source | Image + caption | y |
-| image_display_link | `![alt][[display]](source)((target))` | alt, display, source, target | Image + caption + link | y |
-| internal_link | `[display]<target>` | display, target | Internal link (in-page anchor link) | y |
-| internal_link_title | `[display][[title]]<target>` | display, title, target | Internal link (in-page anchor link) + title | y |
+| imageLink | `![alt](source)((target))` | alt, source, target | Image + link | y |
+| imageDisplay | `![alt][[display]](source)` | alt, display, source | Image + caption | y |
+| imageDisplayLink | `![alt][[display]](source)((target))` | alt, display, source, target | Image + caption + link | y |
+| internalLink | `[display]<target>` | display, target | Internal link (in-page anchor link) | y |
+| internalLinkTitle | `[display][[title]]<target>` | display, title, target | Internal link (in-page anchor link) + title | y |
 | math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed (latex, asciimath), mathMl, svg | Inline math expressions | n |
 
 ---
