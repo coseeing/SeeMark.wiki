@@ -1,6 +1,10 @@
-Welcome to SeeMark's supported syntax documentation. This table below shows all the markdown syntax that SeeMark enhances with custom React components. The **custom** column tells you whether a syntax is unique to SeeMark (`y`) or standard markdown/GitHub syntax (`n`).
+Welcome to SeeMark's supported syntax documentation. This table below shows all the markdown syntax that SeeMark enhances with custom React components.
+
+To render syntax into custom components, use `createMarkdownToReactParser`, as shown in our [usage documentation](https://github.com/coseeing/SeeMark#usage). Pass your own React components via the components option (keyed by **id** in below table) to override defaults custom components provided by SeeMark if needed.
 
 Syntax in the table comes with **position tracking** feature. Each rendered component includes a `position` prop with `start` and `end` properties that pinpoint exactly where it lives in your original markdown source.
+
+The **custom** column tells you whether a syntax is unique to SeeMark (`y`) or standard markdown/GitHub syntax (`n`).
 
 Since SeeMark is build on [marked](https://github.com/markedjs/marked), SeeMark's markdown parser supports all standard markdown syntax, even if it's not listed in the table below. Unlisted syntax will still render in the final HTML output; it just won't get the enhanced treatment of custom component wrappers or position tracking in the process of parsing.
 
