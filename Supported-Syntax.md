@@ -4,7 +4,7 @@ To render syntax into custom components, use `createMarkdownToReactParser`, as s
 
 Syntax in the table comes with **position tracking** feature. Each rendered component includes a `position` prop with `start` and `end` properties that pinpoint exactly where it lives in your original markdown source.
 
-The **custom** column tells you whether a syntax is unique to SeeMark (`y`) or standard markdown/GitHub syntax (`n`).
+The last **custom** column in the table tells you whether a syntax is unique to SeeMark (`y`) or standard markdown/GitHub syntax (`n`).
 
 Since SeeMark is build on [marked](https://github.com/markedjs/marked), SeeMark's markdown parser supports all standard markdown syntax, even if it's not listed in the table below. Unlisted syntax will still render in the final HTML output; it just won't get the enhanced treatment of custom component wrappers or position tracking in the process of parsing.
 
