@@ -1,4 +1,4 @@
-## Supported Syntax Reference
+## Syntax & Components Guide
 
 Welcome to SeeMark's supported syntax documentation. This table below shows all the markdown syntax that SeeMark enhances with custom React components.
 
