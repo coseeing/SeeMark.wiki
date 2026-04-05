@@ -24,7 +24,7 @@ Since SeeMark is build on [marked](https://github.com/markedjs/marked), SeeMark'
 | imageDisplayLink | `![alt][[display]](source)((target))` | alt, display, source, target | Image + caption + link | y |
 | internalLink | `[display]<target>` | display, target | Internal link (in-page anchor link) | y |
 | internalLinkTitle | `[display][[title]]<target>` | display, title, target | Internal link (in-page anchor link) + title | y |
-| math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed (latex, asciimath), mathMl, svg | Inline math expressions | n |
+| math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed (latex, asciimath, nemeth), mathMl, svg, latex | Inline math expressions | n |
 
 
 ## Additional details
