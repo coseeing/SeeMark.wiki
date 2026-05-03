@@ -24,7 +24,7 @@ Since SeeMark is build on [marked](https://github.com/markedjs/marked), SeeMark'
 | imageDisplayLink | `![alt][[display]](source)((target))` | alt, display, source, target | Image + caption + link | y |
 | internalLink | `[display]<target>` | display, target | Internal link (in-page anchor link) | y |
 | internalLinkTitle | `[display][[title]]<target>` | display, title, target | Internal link (in-page anchor link) + title | y |
-| math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) | math, typed (latex, asciimath, nemeth), mathMl, svg, latex | Inline math expressions | n |
+| math | `$...$`, `\(...\)`, `\l...\l` (LaTeX) or `` `...` ``, `\a...\a` (AsciiMath) or `@...@`, `\n...\n` (Nemeth Braille) | math, typed (latex, asciimath, nemeth), mathMl, svg, latex | Inline math expressions | n |
 
 
 ## Additional details
@@ -58,6 +58,7 @@ createMarkdownToReactParser({
 ### math
   - LaTeX delimiters: `$...$` (dollar), `\(...)` (bracket), or `\l...\l` (latex)
   - AsciiMath delimiters: `` `...` `` (grave accent) or `\a...\a` (asciimath)
+  - Nemeth Braille delimiters: `@...@`` (at) or `\n...\n` (nemeth)
   - Rendered as MathML (for screen readers) and SVG (for visual display).
-  - Example: `$E = mc^2$` or `` `x^2 + y^2 = r^2` ``
+  - Example: `$E = mc^2$` or `` `x^2 + y^2 = r^2` `` or `@⠁⠘⠆@`
 
