@@ -56,9 +56,9 @@ createMarkdownToReactParser({
   - For YouTube, URLs in both `/watch?v=` and `/embed/` formats are supported, and will automatically normalized to the embed format in output `source` prop (e.g. `@![Youtube](https://www.youtube.com/watch?v=abc123]` will give `https://www.youtube.com/embed/abc123` as prop source in custom component).
 
 ### math
-  - LaTeX delimiters: `$...$` (dollar), `\(...)` (bracket), or `\l...\l` (latex)
+  - LaTeX delimiters: `$...$` (dollar), `\(...\)` (bracket), or `\l...\l` (latex)
   - AsciiMath delimiters: `` `...` `` (grave accent) or `\a...\a` (asciimath)
-  - Nemeth Braille delimiters: `@...@`` (at) or `\n...\n` (nemeth)
+  - Nemeth Braille delimiters: `@...@` (at) or `\n...\n` (nemeth)
   - Rendered as MathML (for screen readers) and SVG (for visual display).
   - Example: `$E = mc^2$` or `` `x^2 + y^2 = r^2` `` or `@⠁⠘⠆@`
 
